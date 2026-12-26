@@ -26,7 +26,7 @@ def validate_config(cfg):
     for a in rows+scripts:
         require(re.fullmatch('[a-zA-Z0-9][a-zA-Z0-9._-]+',a['filename']) and re.fullmatch('[a-f0-9]{64}',a['sha256']) and 0<a['bytes']<2**31,'Invalid file metadata')
     require(re.fullmatch(r'dedsec-desktop-linux-v0[.]2[.]6-test-[0-9]+',cfg['linuxTag']), 'Unexpected desktop tag')
-    require([a["filename"] for a in rows[:3]]==['DedSec-Launcher-3.3.142-ARM64.apk','DedSec-Launcher-3.3.142-ARMv7.apk','DedSec-Terminal-0.2.apk'], 'Missing ARM variants or Terminal')
+    require([a["filename"] for a in rows[:3]]==['DedSec-Launcher-3.3.143-ARM64.apk','DedSec-Launcher-3.3.143-ARMv7.apk','DedSec-Terminal-0.3.apk'], 'Missing ARM variants or Terminal')
     for i,a in enumerate(rows):
         prefix='https://github.com/dedsec1121fk/'
         release='Android-Apps/releases/download/'+cfg['sourceTag'] if i<7 else 'DedSec-Project/releases/download/apps-v3.3.69-test-46317401079-46313097605'
@@ -101,13 +101,13 @@ def publish():
                     require("versionName='"+a['version']+"'" in meta,'Version mismatch')
                     if i<2:
                         expected_abi=('arm64-v8a','armeabi-v7a')[i]
-                        require("name='com.dedsec.applauncher'" in meta and "versionCode='162'" in meta,'Wrong launcher identity')
+                        require("name='com.dedsec.applauncher'" in meta and "versionCode='163'" in meta,'Wrong launcher identity')
                         with zipfile.ZipFile(path) as apk:
                             libs={entry.split('/')[1] for entry in apk.namelist() if entry.startswith("lib/") and entry.endswith(".so")}
                             require(libs=={expected_abi},'Unexpected native ABIs')
                             require(f"lib/{expected_abi}/libdedsecpty.so" in apk.namelist(),'Launcher PTY missing')
                     if i==2:
-                        require("name='com.dedsec.terminal'" in meta and "versionCode='2'" in meta,'Wrong terminal identity')
+                        require("name='com.dedsec.terminal'" in meta and "versionCode='3'" in meta,'Wrong terminal identity')
                         with zipfile.ZipFile(path) as apk:
                             for abi in ('arm64-v8a','armeabi-v7a','x86','x86_64'):
                                 require(f"lib/{abi}/libdedsecpty.so" in apk.namelist(),'Terminal PTY missing for '+abi)
