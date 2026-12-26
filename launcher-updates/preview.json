@@ -3,30 +3,30 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 162,
-  "versionName": "3.3.142",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.142-test-51993196396/DedSec-Launcher-3.3.142-ARM64.apk",
-  "apkSha256": "b7e6d69db39d69d72be50a306157af0f26c21c1993afd49dd70568b537708fac",
-  "apkBytes": 555837723,
-  "publishedAt": "2026-12-26T20:35:01Z",
+  "versionCode": 163,
+  "versionName": "3.3.143",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.143-test-52010345833/DedSec-Launcher-3.3.143-ARM64.apk",
+  "apkSha256": "ba7e91e044adfab01c1b64c261c2ece36775d615cddfc9cb1dbfb07aa99bbf9f",
+  "apkBytes": 555850011,
+  "publishedAt": "2026-12-26T22:39:39Z",
   "changes_en": [
-    "Terminal 0.2 adds Ctrl+C, Ctrl+D, script review and floating output. Linux adds Delete, F1–F4 and four Ctrl shortcuts."
+    "Terminal 0.3 includes offline Python 3.11, file import and 13 bilingual tools."
   ],
   "changes_el": [
-    "Το Terminal 0.2 προσθέτει Ctrl+C, Ctrl+D, έλεγχο σεναρίων και αιωρούμενη έξοδο. Το Linux προσθέτει Delete, F1–F4 και τέσσερις συντομεύσεις Ctrl."
+    "Το Terminal 0.3 περιλαμβάνει Python 3.11 εκτός σύνδεσης, εισαγωγή αρχείων και 13 δίγλωσσα εργαλεία."
   ],
   "variants": [
     {
       "abi": "arm64-v8a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.142-test-51993196396/DedSec-Launcher-3.3.142-ARM64.apk",
-      "apkSha256": "b7e6d69db39d69d72be50a306157af0f26c21c1993afd49dd70568b537708fac",
-      "apkBytes": 555837723
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.143-test-52010345833/DedSec-Launcher-3.3.143-ARM64.apk",
+      "apkSha256": "ba7e91e044adfab01c1b64c261c2ece36775d615cddfc9cb1dbfb07aa99bbf9f",
+      "apkBytes": 555850011
     },
     {
       "abi": "armeabi-v7a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.142-test-51993196396/DedSec-Launcher-3.3.142-ARMv7.apk",
-      "apkSha256": "4155b178db138debbdbf4cae20240451c272dc43041fdbfaf71b08d5761d109b",
-      "apkBytes": 553515351
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.143-test-52010345833/DedSec-Launcher-3.3.143-ARMv7.apk",
+      "apkSha256": "beaf9b3ae09b905935f1480a8e9160aa45b185308ffac9cdfd43e1728076498f",
+      "apkBytes": 553527639
     }
   ]
 }
