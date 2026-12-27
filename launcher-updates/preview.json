@@ -3,30 +3,30 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 164,
-  "versionName": "3.3.144",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.144-test-52093908328/DedSec-Launcher-3.3.144-ARM64.apk",
-  "apkSha256": "2437cfbd1a283ae6b1c7d4b07b6edeb587908c4a32a07e98736a45c6eff0d14e",
-  "apkBytes": 555862299,
-  "publishedAt": "2026-12-27T11:29:23Z",
+  "versionCode": 166,
+  "versionName": "3.3.146",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.146-test-52159051130/DedSec-Launcher-3.3.146-ARM64.apk",
+  "apkSha256": "c765616b60639afc17963e812070f7950754d698200e8b2af7024a95050736dd",
+  "apkBytes": 559143195,
+  "publishedAt": "2026-12-27T20:43:19Z",
   "changes_en": [
-    "Terminal 0.4 supports local pure Python wheels, hidden input, four themes and PDF output. Linux can save the session and free RAM when idle."
+    "Launcher 3.3.146 and Terminal 0.6 keep separate copies of QR codes and Tree Explorer reports with matching filenames. Browse folders with Export file to retrieve private copies, even if Android denied access to Downloads."
   ],
   "changes_el": [
-    "Το Terminal 0.4 υποστηρίζει τοπικά πακέτα καθαρής Python, κρυφή εισαγωγή, τέσσερα θέματα και εξαγωγή PDF. Το Linux μπορεί να αποθηκεύει και να αποδεσμεύει RAM σε αδράνεια."
+    "Ο Launcher 3.3.146 και το Terminal 0.6 κρατούν χωριστά αντίγραφα για κωδικούς QR και αναφορές Tree Explorer με το ίδιο όνομα. Με την Εξαγωγή αρχείου μπορείς να βρεις τα ιδιωτικά αντίγραφα ανά φάκελο, ακόμη κι αν το Android αρνήθηκε την πρόσβαση στις Λήψεις."
   ],
   "variants": [
     {
       "abi": "arm64-v8a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.144-test-52093908328/DedSec-Launcher-3.3.144-ARM64.apk",
-      "apkSha256": "2437cfbd1a283ae6b1c7d4b07b6edeb587908c4a32a07e98736a45c6eff0d14e",
-      "apkBytes": 555862299
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.146-test-52159051130/DedSec-Launcher-3.3.146-ARM64.apk",
+      "apkSha256": "c765616b60639afc17963e812070f7950754d698200e8b2af7024a95050736dd",
+      "apkBytes": 559143195
     },
     {
       "abi": "armeabi-v7a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.144-test-52093908328/DedSec-Launcher-3.3.144-ARMv7.apk",
-      "apkSha256": "ab964e189a8efa218dc65fcf2c740a2522949aab32d1fda493beace3dbbc7c5d",
-      "apkBytes": 553539927
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.146-test-52159051130/DedSec-Launcher-3.3.146-ARMv7.apk",
+      "apkSha256": "bee2b7ef34786dc913aa25ee467337550f1a4bb4df07fbc6b38f4ae73c43deba",
+      "apkBytes": 556820823
     }
   ]
 }
