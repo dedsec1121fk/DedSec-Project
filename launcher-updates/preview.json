@@ -3,30 +3,30 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 163,
-  "versionName": "3.3.143",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.143-test-52010345833/DedSec-Launcher-3.3.143-ARM64.apk",
-  "apkSha256": "ba7e91e044adfab01c1b64c261c2ece36775d615cddfc9cb1dbfb07aa99bbf9f",
-  "apkBytes": 555850011,
-  "publishedAt": "2026-12-26T22:39:39Z",
+  "versionCode": 164,
+  "versionName": "3.3.144",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.144-test-52093908328/DedSec-Launcher-3.3.144-ARM64.apk",
+  "apkSha256": "2437cfbd1a283ae6b1c7d4b07b6edeb587908c4a32a07e98736a45c6eff0d14e",
+  "apkBytes": 555862299,
+  "publishedAt": "2026-12-27T11:29:23Z",
   "changes_en": [
-    "Terminal 0.3 includes offline Python 3.11, file import and 13 bilingual tools."
+    "Terminal 0.4 supports local pure Python wheels, hidden input, four themes and PDF output. Linux can save the session and free RAM when idle."
   ],
   "changes_el": [
-    "Το Terminal 0.3 περιλαμβάνει Python 3.11 εκτός σύνδεσης, εισαγωγή αρχείων και 13 δίγλωσσα εργαλεία."
+    "Το Terminal 0.4 υποστηρίζει τοπικά πακέτα καθαρής Python, κρυφή εισαγωγή, τέσσερα θέματα και εξαγωγή PDF. Το Linux μπορεί να αποθηκεύει και να αποδεσμεύει RAM σε αδράνεια."
   ],
   "variants": [
     {
       "abi": "arm64-v8a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.143-test-52010345833/DedSec-Launcher-3.3.143-ARM64.apk",
-      "apkSha256": "ba7e91e044adfab01c1b64c261c2ece36775d615cddfc9cb1dbfb07aa99bbf9f",
-      "apkBytes": 555850011
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.144-test-52093908328/DedSec-Launcher-3.3.144-ARM64.apk",
+      "apkSha256": "2437cfbd1a283ae6b1c7d4b07b6edeb587908c4a32a07e98736a45c6eff0d14e",
+      "apkBytes": 555862299
     },
     {
       "abi": "armeabi-v7a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.143-test-52010345833/DedSec-Launcher-3.3.143-ARMv7.apk",
-      "apkSha256": "beaf9b3ae09b905935f1480a8e9160aa45b185308ffac9cdfd43e1728076498f",
-      "apkBytes": 553527639
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.144-test-52093908328/DedSec-Launcher-3.3.144-ARMv7.apk",
+      "apkSha256": "ab964e189a8efa218dc65fcf2c740a2522949aab32d1fda493beace3dbbc7c5d",
+      "apkBytes": 553539927
     }
   ]
 }
