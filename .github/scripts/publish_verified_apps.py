@@ -2,6 +2,63 @@
 from pathlib import Path
 import zipfile,hashlib,json,os,re,subprocess,tempfile,shutil
 
+PRIOR_APKS={
+    "ButSystem.apk": [
+        "com.dedsec.butsystem",
+        "1",
+        "1.0.0",
+        "f0a1d56358482b3d7b9bbf7eb12b7b94b92fd42577a750b1394ba558657d6627"
+    ],
+    "Connections.apk": [
+        "com.dedsec.connections",
+        "4",
+        "1.0.3",
+        "78d67ef6c332cc12336a94414d5cf4044e1f4cae4e239f41b666b16a69adb20f"
+    ],
+    "DeadMansSwitch.apk": [
+        "com.dedsec.deadmansswitch",
+        "2",
+        "1.0.1",
+        "96520476a8b2a5256d196278609d95cdcc87b4ece86f37c401b757628f007165"
+    ],
+    "DedSecsServer.apk": [
+        "com.dedsec.server",
+        "4",
+        "1.0.3",
+        "759debb84362ab9954a0862b616a978c152377a971687e047523c16c65ef86bd"
+    ],
+    "DevicesFinder.apk": [
+        "com.dedsec.devicesfinder",
+        "4",
+        "1.0.3",
+        "2e31c9bb4efc21d6e2673f0d48a1c57f623bd2e57b80e97397845bda5a2f2f56"
+    ],
+    "DigitalFootprintFinder.apk": [
+        "com.dedsec.digitalfootprint",
+        "4",
+        "1.0.3",
+        "496baff9e7208974de00c6a5c9dcff764d37a9a5d0f80d73d06dc7aceabf2fab"
+    ],
+    "SimpleWebsitesCreator.apk": [
+        "com.dedsec.webcreator",
+        "4",
+        "1.0.3",
+        "c5b0c7fa79c95ef56e11f4b57b272db52b27c0c3fad73959638b26daf28fb8fb"
+    ],
+    "DedSecsNetwork-debug.apk": [
+        "com.dedsec.network",
+        "2",
+        "1.0.1",
+        "24e8d78c9a9d44f27475cdc16f8b0e145dcaba71da60dfbd55a84a6c61463f3b"
+    ],
+    "PhoneSpecs-debug.apk": [
+        "com.dedsec.phonespecs",
+        "1",
+        "1.0.0",
+        "24e8d78c9a9d44f27475cdc16f8b0e145dcaba71da60dfbd55a84a6c61463f3b"
+    ]
+}
+
 def call(*args):
     return subprocess.check_output(args,text=True).strip()
 
@@ -26,7 +83,7 @@ def validate_config(cfg):
     for a in rows+scripts:
         require(re.fullmatch('[a-zA-Z0-9][a-zA-Z0-9._-]+',a['filename']) and re.fullmatch('[a-f0-9]{64}',a['sha256']) and 0<a['bytes']<2**31,'Invalid file metadata')
     require(re.fullmatch(r'dedsec-desktop-linux-v0[.]2[.]6-test-[0-9]+',cfg['linuxTag']), 'Unexpected desktop tag')
-    require([a["filename"] for a in rows[:3]]==['DedSec-Launcher-3.3.143-ARM64.apk','DedSec-Launcher-3.3.143-ARMv7.apk','DedSec-Terminal-0.3.apk'], 'Missing ARM variants or Terminal')
+    require([a["filename"] for a in rows[:3]]==['DedSec-Launcher-3.3.144-ARM64.apk','DedSec-Launcher-3.3.144-ARMv7.apk','DedSec-Terminal-0.4.apk'], 'Missing ARM variants or Terminal')
     for i,a in enumerate(rows):
         prefix='https://github.com/dedsec1121fk/'
         release='Android-Apps/releases/download/'+cfg['sourceTag'] if i<7 else 'DedSec-Project/releases/download/apps-v3.3.69-test-46317401079-46313097605'
@@ -95,19 +152,27 @@ def publish():
                 require(not re.search(r'(?i)f-?droid|[.]apk(?:$|\s)|heliboard|fennec|thunderbird|com[.]termux',inventory),'Unexpected Android package in Linux '+path.name)
             if path.suffix=='.apk':
                 cert=call(signer,'verify','--print-certs',path)
+                if i>=7:
+                    pkg,code,version,fingerprint=PRIOR_APKS[path.name]
+                    require(fingerprint in cert,"Standalone certificate changed")
+                    meta=call(signer.with_name("aapt"),"dump","badging",path).splitlines()[0]
+                    require(a["version"]==version and f"name='{pkg}'" in meta and
+                            f"versionCode='{code}'" in meta and f"versionName='{version}'" in meta,
+                            "Incorrect standalone identity or version")
+                    print("Verified:",meta,flush=True)
                 if i<7:
                     require('8468565a2fbeabcf83725e3db0a71784c2fd0171dcf7705daef8a8a39177980d' in cert,'TEST certificate mismatch')
                     meta=call(signer.with_name('aapt'),'dump','badging',path).splitlines()[0]
                     require("versionName='"+a['version']+"'" in meta,'Version mismatch')
                     if i<2:
                         expected_abi=('arm64-v8a','armeabi-v7a')[i]
-                        require("name='com.dedsec.applauncher'" in meta and "versionCode='163'" in meta,'Wrong launcher identity')
+                        require("name='com.dedsec.applauncher'" in meta and "versionCode='164'" in meta,'Wrong launcher identity')
                         with zipfile.ZipFile(path) as apk:
                             libs={entry.split('/')[1] for entry in apk.namelist() if entry.startswith("lib/") and entry.endswith(".so")}
                             require(libs=={expected_abi},'Unexpected native ABIs')
                             require(f"lib/{expected_abi}/libdedsecpty.so" in apk.namelist(),'Launcher PTY missing')
                     if i==2:
-                        require("name='com.dedsec.terminal'" in meta and "versionCode='3'" in meta,'Wrong terminal identity')
+                        require("name='com.dedsec.terminal'" in meta and "versionCode='4'" in meta,'Wrong terminal identity')
                         with zipfile.ZipFile(path) as apk:
                             for abi in ('arm64-v8a','armeabi-v7a','x86','x86_64'):
                                 require(f"lib/{abi}/libdedsecpty.so" in apk.namelist(),'Terminal PTY missing for '+abi)
