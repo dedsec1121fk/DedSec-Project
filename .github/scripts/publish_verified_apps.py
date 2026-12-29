@@ -71,6 +71,17 @@ def require(condition,message):
 def sha(path):
     with path.open('rb') as f: return hashlib.file_digest(f,'sha256').hexdigest()
 
+def verify_terminal_runtime(apk,abis):
+    paths=set(apk.namelist())
+    require('assets/packages/common.zip' in paths,'Missing shared Terminal data')
+    indexes={p for p in paths if p.startswith('assets/packages/') and p.endswith('.json')}
+    require(indexes=={f'assets/packages/{abi}.json' for abi in abis},'Incorrect Terminal package indexes')
+    for abi in abis:
+        require({f'lib/{abi}/libdedsecpty.so',f'lib/{abi}/libdst_bash.so',
+                 f'assets/packages/{abi}.zip'} <= paths,'Incomplete Terminal runtime for '+abi)
+        catalog=json.loads(apk.read(f'assets/packages/{abi}.json'))['packages']
+        require(len(catalog)==42 and {'bash','python','git','tmux'}<=catalog.keys(),'Unexpected Terminal catalog')
+
 def validate_config(cfg):
     tag=cfg['tag']
     rows=cfg['assets']
@@ -83,7 +94,7 @@ def validate_config(cfg):
     for a in rows+scripts:
         require(re.fullmatch('[a-zA-Z0-9][a-zA-Z0-9._-]+',a['filename']) and re.fullmatch('[a-f0-9]{64}',a['sha256']) and 0<a['bytes']<2**31,'Invalid file metadata')
     require(re.fullmatch(r'dedsec-desktop-linux-v0[.]2[.]6-test-[0-9]+',cfg['linuxTag']), 'Unexpected desktop tag')
-    require([a["filename"] for a in rows[:3]]==['DedSec-Launcher-3.3.147-ARM64.apk','DedSec-Launcher-3.3.147-ARMv7.apk','DedSec-Terminal-0.7.apk'], 'Missing ARM variants or Terminal')
+    require([a["filename"] for a in rows[:3]]==['DedSec-Launcher-3.3.148-ARM64.apk','DedSec-Launcher-3.3.148-ARMv7.apk','DedSec-Terminal-0.12.apk'], 'Missing ARM variants or Terminal')
     for i,a in enumerate(rows):
         prefix='https://github.com/dedsec1121fk/'
         release='Android-Apps/releases/download/'+cfg['sourceTag'] if i<7 else 'DedSec-Project/releases/download/apps-v3.3.69-test-46317401079-46313097605'
@@ -166,16 +177,15 @@ def publish():
                     require("versionName='"+a['version']+"'" in meta,'Version mismatch')
                     if i<2:
                         expected_abi=('arm64-v8a','armeabi-v7a')[i]
-                        require("name='com.dedsec.applauncher'" in meta and "versionCode='167'" in meta,'Wrong launcher identity')
+                        require("name='com.dedsec.applauncher'" in meta and "versionCode='168'" in meta,'Wrong launcher identity')
                         with zipfile.ZipFile(path) as apk:
                             libs={entry.split('/')[1] for entry in apk.namelist() if entry.startswith("lib/") and entry.endswith(".so")}
                             require(libs=={expected_abi},'Unexpected native ABIs')
-                            require(f"lib/{expected_abi}/libdedsecpty.so" in apk.namelist(),'Launcher PTY missing')
+                            verify_terminal_runtime(apk, {expected_abi})
                     if i==2:
-                        require("name='com.dedsec.terminal'" in meta and "versionCode='7'" in meta,'Wrong terminal identity')
+                        require("name='com.dedsec.terminal'" in meta and "versionCode='12'" in meta,'Wrong terminal identity')
                         with zipfile.ZipFile(path) as apk:
-                            for abi in ('arm64-v8a','armeabi-v7a','x86','x86_64'):
-                                require(f"lib/{abi}/libdedsecpty.so" in apk.namelist(),'Terminal PTY missing for '+abi)
+                            verify_terminal_runtime(apk, {'arm64-v8a','armeabi-v7a','x86','x86_64'})
                     print('Verified:',meta,flush=True)
             paths[path.name]=path
         archive=cfg['launcherZip']
