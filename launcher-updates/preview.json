@@ -3,30 +3,30 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 167,
-  "versionName": "3.3.147",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.147-test-52182487947/DedSec-Launcher-3.3.147-ARM64.apk",
-  "apkSha256": "e25f25c484002a840a48d6b983ad2637fb1b367937c30783ea86ef276c34122b",
-  "apkBytes": 559295264,
-  "publishedAt": "2026-12-28T06:21:21Z",
+  "versionCode": 168,
+  "versionName": "3.3.148",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARM64.apk",
+  "apkSha256": "4ccb34648b635442578629e16686a137ae9abc4bf67ff116a08df2087bbd2b0c",
+  "apkBytes": 603916175,
+  "publishedAt": "2026-12-29T12:59:20Z",
   "changes_en": [
-    "Launcher 3.3.147 includes Terminal 0.7 with four interactive VT sessions, Android API commands and script shortcuts. For an interactive window over other apps, install standalone Terminal. Native Termux packages still require Termux."
+    "Launcher 3.3.148 brings Terminal 0.12 to both ARM builds. Bash, Git and Python work offline. Float lets you type over other apps with your permission."
   ],
   "changes_el": [
-    "Ο Launcher 3.3.147 περιλαμβάνει το Terminal 0.7 με τέσσερις διαδραστικές συνεδρίες VT, εντολές API Android και συντομεύσεις σεναρίων. Για πληκτρολόγηση πάνω από άλλες εφαρμογές εγκατέστησε το αυτόνομο Terminal. Τα πακέτα Termux απαιτούν το Termux."
+    "Ο Launcher 3.3.148 ενσωματώνει το Terminal 0.12 και στις δύο εκδόσεις ARM. Τα Bash, Git και Python λειτουργούν εκτός σύνδεσης. Με την άδειά σου μπορείς να γράφεις σε αιωρούμενο παράθυρο."
   ],
   "variants": [
     {
       "abi": "arm64-v8a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.147-test-52182487947/DedSec-Launcher-3.3.147-ARM64.apk",
-      "apkSha256": "e25f25c484002a840a48d6b983ad2637fb1b367937c30783ea86ef276c34122b",
-      "apkBytes": 559295264
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARM64.apk",
+      "apkSha256": "4ccb34648b635442578629e16686a137ae9abc4bf67ff116a08df2087bbd2b0c",
+      "apkBytes": 603916175
     },
     {
       "abi": "armeabi-v7a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.147-test-52182487947/DedSec-Launcher-3.3.147-ARMv7.apk",
-      "apkSha256": "c7429c5f204a86baa82e1602ba49a166ec08de94228c640816d4332a21420bb4",
-      "apkBytes": 556976988
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARMv7.apk",
+      "apkSha256": "42d82c6d7386a6d2d66a6875426077b977cfbcdb861459d6ec544cd129aad976",
+      "apkBytes": 597477739
     }
   ]
 }
