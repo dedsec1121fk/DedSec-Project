@@ -10,19 +10,19 @@
 
 Download these files directly from DedSec-Project. Compatibility varies by device, and some apps support only part of the original script’s functionality. The launcher uses a preview signing certificate.
 
-[Release](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.148-test-52513542938) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/SHA256SUMS.txt)
+[Release](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.149-test-52614835104) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/SHA256SUMS.txt)
 
 ### Apps
 
-[ARM64 APK](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARM64.apk) · [ARMv7 APK](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARMv7.apk) · [DedSec Terminal](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Terminal-0.12.apk) · [Terminal guide](https://github.com/dedsec1121fk/Android-Apps/blob/c1057c2047a9a057e9d48e831699e867467f2d77/Python-to-APK-AI-Toolkit/projects/AndroidAppLauncher/terminal/README.md) · [Portable Linux](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSecDesktop-Linux.tar.gz) · [Linux runtime](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/dedsec-desktop-runtime_0.2.6_amd64.deb) · [Linux launcher](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/dedsec-desktop_0.2.6_all.deb) · [Test coverage](https://github.com/dedsec1121fk/DedSec-Project/blob/main/Apps/Release-Notes/3.3.148-tests.md)
+[ARM64 APK](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARM64.apk) · [ARMv7 APK](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARMv7.apk) · [DedSec Terminal](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Terminal-0.13.apk) · [Terminal guide](https://github.com/dedsec1121fk/Android-Apps/blob/7f3fb466785840e8e8acee5a4fdebc59e26ae622/Python-to-APK-AI-Toolkit/projects/AndroidAppLauncher/terminal/README.md) · [Portable Linux](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSecDesktop-Linux.tar.gz) · [Linux runtime](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/dedsec-desktop-runtime_0.2.6_amd64.deb) · [Linux launcher](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/dedsec-desktop_0.2.6_all.deb) · [Test coverage](https://github.com/dedsec1121fk/DedSec-Project/blob/main/Apps/Release-Notes/3.3.149-tests.md)
 
 Signed preview for Android 8 and later. Choose ARM64 for 64-bit ARM Android or ARMv7 for 32-bit ARM Android. Check the operating system, even on a 64-bit phone. If Android reports an invalid package, compare the file size and SHA-256, check free space and make sure the installed app uses the same signing certificate. Back up your data before reinstalling.
 
-Open Launcher Settings → Screen time and app pauses to pause launches for 15, 30 or 60 minutes or until midnight. Daily limits on installed apps use Android usage access. These controls cover launches through DedSec only. Running apps stay open. Terminal 0.12 comes with 42 offline packages such as Bash, Python, Git and tmux. Use Packages to install compatible tools from Termux Main. For an interactive window over other apps, choose Float and allow overlay access. The two editions have separate workspaces. Some packages and official plugins still require Termux. PDFs go to Downloads/DedSec Terminal. Linux can save the session and free RAM when idle. Keep Termux Family for its packages and plugins.
+Open Launcher Settings → Screen time and app pauses to pause launches for 15, 30 or 60 minutes or until midnight. Daily limits on installed apps use Android usage access. These controls cover launches through DedSec only. Running apps stay open. Terminal 0.13 keeps interpreter paths stable during updates and finds pip commands. Preview installations with pkg install --dry-run, check installed files with pkg check and repair a package with pkg reinstall. It comes with 42 offline packages such as Bash, Python, Git and tmux. Use Packages to install compatible tools from Termux Main. For an interactive window over other apps, choose Float and allow overlay access. The two editions have separate workspaces. Some packages and official plugins still require Termux. PDFs go to Downloads/DedSec Terminal. Linux can save the session and free RAM when idle. Keep Termux Family for its packages and plugins.
 
 #### Android
 
-[Launcher 3.3.148 release notes](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.148-test-52513542938) · Signed ARM preview. [Optional F-Droid APKs](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) include Fennec, Thunderbird, HeliBoard, Unstoppable Wallet and five Termux packages.
+[Launcher 3.3.149 release notes](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.149-test-52614835104) · Signed ARM preview. [Optional F-Droid APKs](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) include Fennec, Thunderbird, HeliBoard, Unstoppable Wallet and five Termux packages.
 
 Long-press a widget to move it. Drag one of the handles to resize it.
 
@@ -37,15 +37,15 @@ The launcher checks for updates on Sunday at 00:00 local time and retries missed
 
 **What It Helps With** — Customize your home screen, organize apps and download only the optional apps you choose.
 
-**Description** — For 64-bit ARM Android 8+. Organize your home screen, set app pauses and open Terminal 0.12 with 42 offline packages and interactive Float. Shell commands use the permissions you grant Launcher.
+**Description** — For 64-bit ARM Android 8+. Organize your home screen, set app pauses and open Terminal 0.13 with 42 offline packages and interactive Float. Shell commands use the permissions you grant Launcher.
 
 **Platform Support** — Android — APK
 
-**Version** — 3.3.148 — ARM64
+**Version** — 3.3.149 — ARM64
 
-**Download** — [DedSec-Launcher-3.3.148-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARM64.apk) · [ZIP](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARM64.zip)
+**Download** — [DedSec-Launcher-3.3.149-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARM64.apk) · [ZIP](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARM64.zip)
 
-**SHA-256** — `4ccb34648b635442578629e16686a137ae9abc4bf67ff116a08df2087bbd2b0c`
+**SHA-256** — `5a10688d2bfbe43e048abc53723672f8437bac25eceb22604dc50d0238db1f8c`
 
 </details>
 
@@ -54,11 +54,11 @@ The launcher checks for updates on Sunday at 00:00 local time and retries missed
 
 Customize your home screen, organize apps and download only the optional apps you choose.
 
-For 32-bit ARM Android 8+ (armeabi-v7a), including phones with a 64-bit processor running a 32-bit system. Includes the same Terminal 0.12 tools as ARM64.
+For 32-bit ARM Android 8+ (armeabi-v7a), including phones with a 64-bit processor running a 32-bit system. Includes the same Terminal 0.13 tools as ARM64.
 
-Android · 3.3.148 · [DedSec-Launcher-3.3.148-ARMv7.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARMv7.apk)
+Android · 3.3.149 · [DedSec-Launcher-3.3.149-ARMv7.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARMv7.apk)
 
-**SHA-256** — `42d82c6d7386a6d2d66a6875426077b977cfbcdb861459d6ec544cd129aad976`
+**SHA-256** — `b96190fbff085a88572b879b3724da9855bed87e703be6305150527c109c578b`
 
 </details>
 
@@ -67,11 +67,11 @@ Android · 3.3.148 · [DedSec-Launcher-3.3.148-ARMv7.apk](https://github.com/ded
 
 Run local Android shell commands and compatible scripts without root.
 
-Run Bash, Git, Python and tmux without a separate Termux installation. Switch between four VT sessions or type in Float. Use pkg for compatible Termux Main packages and dedsec-api to list Android commands. Official plugins still require Termux.
+Run Bash, Git, Python and tmux offline. Preview package changes, check installed files or reinstall a damaged tool. Open a read-only copy of a workspace file with Android. Some packages and official plugins need Termux.
 
-Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Terminal-0.12.apk)
+Android · 0.13 · [DedSec-Terminal-0.13.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Terminal-0.13.apk)
 
-**SHA-256** — `e4d7c404af69c5af5f2b654b579fc8549f386f6d965128d350d24a6bbd3da260`
+**SHA-256** — `d23b93cf9144343bb620450a610c074fc6a6c0c211fab254789e6ac42ef8b665`
 
 </details>
 
@@ -86,9 +86,9 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version** — 1.29
 
-**Download** — [File-Explorer-1.29.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/File-Explorer-1.29.apk)
+**Download** — [File-Explorer-1.29.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/File-Explorer-1.29.apk)
 
-**SHA-256** — `3825616462ed951657324789c54ae20c4d33ca1a563f4e312b97183db4c8319a`
+**SHA-256** — `851b04ae86063cb2570519667efe783add8020250e8e4e47c5cd2babde333ee0`
 
 </details>
 
@@ -103,9 +103,9 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version** — 0.5
 
-**Download** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/Android-Savior-0.5.apk)
+**Download** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/Android-Savior-0.5.apk)
 
-**SHA-256** — `156f90b1d7aa793c871bd5ddf9ad7ca66076dc6d25f15da2c10bc0850de1f3c7`
+**SHA-256** — `7590f88ec7149957850c88737b3734a1e810dabbd14204b9c9969af6daf06f15`
 
 </details>
 
@@ -120,9 +120,9 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version** — 1.3
 
-**Download** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Scripts-Reader-1.3.apk)
+**Download** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Scripts-Reader-1.3.apk)
 
-**SHA-256** — `9da312761e2462829c3d65c3309d46a841f476392541d7b07ed4b5751382005c`
+**SHA-256** — `b3b085d79dddbdf7cb1bc58576c5242771e1fd8824d399750a78dc20e9383cc5`
 
 </details>
 
@@ -137,9 +137,9 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version** — 0.2
 
-**Download** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/Anti-Virus-0.2.apk)
+**Download** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/Anti-Virus-0.2.apk)
 
-**SHA-256** — `3a91fea543e115b00a9a42f02093770f6315c35cd6a341eee3205d46b117f37c`
+**SHA-256** — `0c04001d71068832080c384372497f0ec9b0dd3c50ee6cf67e626a01e06e1660`
 
 </details>
 
@@ -154,7 +154,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version:** Earlier standalone release
 
-**Download:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/ButSystem.apk)
+**Download:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/ButSystem.apk)
 
 **SHA-256:** `f2d812f95ddfda646870bde85da53058839413afe43c23952e9fc127fbf7bb84`
 
@@ -171,7 +171,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version:** Earlier standalone release
 
-**Download:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/Connections.apk)
+**Download:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/Connections.apk)
 
 **SHA-256:** `5bfd5fb3ba931ccf4a8c24ade187cf3d2062e13520079a47a552bd03bf1f247f`
 
@@ -188,7 +188,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version:** Earlier standalone release
 
-**Download:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DeadMansSwitch.apk)
+**Download:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DeadMansSwitch.apk)
 
 **SHA-256:** `ac7f80d0d4bfb757b8e0e4daab1ddad416749977919ae8f80a184a414a5abf3f`
 
@@ -205,7 +205,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version:** Earlier standalone release
 
-**Download:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSecsServer.apk)
+**Download:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSecsServer.apk)
 
 **SHA-256:** `2bb35a02c60f5569a3d2afc444394e283543e26441c9e4ecc42088e35577bb86`
 
@@ -222,7 +222,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version:** Earlier standalone release
 
-**Download:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DevicesFinder.apk)
+**Download:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DevicesFinder.apk)
 
 **SHA-256:** `cc1cb9136729bda68271593ac2897059eb7d6ce8f8e1381661281c31b6f571ea`
 
@@ -239,7 +239,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version:** Earlier standalone release
 
-**Download:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DigitalFootprintFinder.apk)
+**Download:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DigitalFootprintFinder.apk)
 
 **SHA-256:** `21f94d7ec37640ca4a445a7b2747b953f96858987beb5807374e838b9355baf8`
 
@@ -256,7 +256,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version:** Earlier standalone release
 
-**Download:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/SimpleWebsitesCreator.apk)
+**Download:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/SimpleWebsitesCreator.apk)
 
 **SHA-256:** `bcd947fefca900032a3d85cd90c5faac819ba2378aac6404bc2e292bd0a804bd`
 
@@ -273,7 +273,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version:** Earlier standalone release
 
-**Download:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSecsNetwork-debug.apk)
+**Download:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSecsNetwork-debug.apk)
 
 **SHA-256:** `45e0c296cbf0877fe8b80180d42a50b29db57f7e342ef9507756391c2fb1676d`
 
@@ -290,7 +290,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Version:** Earlier standalone release
 
-**Download:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/PhoneSpecs-debug.apk)
+**Download:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/PhoneSpecs-debug.apk)
 
 **SHA-256:** `fd555ec3caa99f8cc7633b214867f82b528952e32218f9167e487c943fa38999`
 
@@ -315,19 +315,19 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 Κατέβασε τα αρχεία απευθείας από το DedSec-Project. Η συμβατότητα διαφέρει ανά συσκευή και ορισμένες εφαρμογές υποστηρίζουν μόνο μέρος των λειτουργιών του αρχικού script. Ο launcher χρησιμοποιεί πιστοποιητικό υπογραφής προέκδοσης.
 
-[Εκδόσεις](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.148-test-52513542938) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/SHA256SUMS.txt)
+[Εκδόσεις](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.149-test-52614835104) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/SHA256SUMS.txt)
 
 ### Εφαρμογές
 
-[ARM64 APK](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARM64.apk) · [ARMv7 APK](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARMv7.apk) · [DedSec Terminal](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Terminal-0.12.apk) · [Οδηγός Terminal](https://github.com/dedsec1121fk/Android-Apps/blob/c1057c2047a9a057e9d48e831699e867467f2d77/Python-to-APK-AI-Toolkit/projects/AndroidAppLauncher/terminal/README.md) · [Φορητό Linux](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSecDesktop-Linux.tar.gz) · [Linux runtime](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/dedsec-desktop-runtime_0.2.6_amd64.deb) · [Linux launcher](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/dedsec-desktop_0.2.6_all.deb) · [Τι ελέγχθηκε](https://github.com/dedsec1121fk/DedSec-Project/blob/main/Apps/Release-Notes/3.3.148-tests.md)
+[ARM64 APK](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARM64.apk) · [ARMv7 APK](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARMv7.apk) · [DedSec Terminal](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Terminal-0.13.apk) · [Οδηγός Terminal](https://github.com/dedsec1121fk/Android-Apps/blob/7f3fb466785840e8e8acee5a4fdebc59e26ae622/Python-to-APK-AI-Toolkit/projects/AndroidAppLauncher/terminal/README.md) · [Φορητό Linux](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSecDesktop-Linux.tar.gz) · [Linux runtime](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/dedsec-desktop-runtime_0.2.6_amd64.deb) · [Linux launcher](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/dedsec-desktop_0.2.6_all.deb) · [Τι ελέγχθηκε](https://github.com/dedsec1121fk/DedSec-Project/blob/main/Apps/Release-Notes/3.3.149-tests.md)
 
 Υπογεγραμμένη δοκιμαστική έκδοση για Android 8 ή νεότερο. Επίλεξε ARM64 για λειτουργικό ARM 64 bit ή ARMv7 για λειτουργικό ARM 32 bit, ακόμη και σε κινητό 64 bit. Σε σφάλμα μη έγκυρου πακέτου, έλεγξε μέγεθος αρχείου, SHA-256, ελεύθερο χώρο και αν η εγκατεστημένη εφαρμογή έχει την ίδια υπογραφή. Κράτησε αντίγραφα πριν από επανεγκατάσταση.
 
-Άνοιξε Ρυθμίσεις Launcher → Χρόνος οθόνης και παύση εφαρμογών για παύση 15, 30 ή 60 λεπτών ή μέχρι τα μεσάνυχτα. Τα ημερήσια όρια εγκατεστημένων εφαρμογών χρειάζονται πρόσβαση χρήσης. Ισχύουν μόνο για εκκινήσεις μέσω DedSec. Οι ανοιχτές εφαρμογές συνεχίζουν να λειτουργούν. Το Terminal 0.12 περιλαμβάνει 42 πακέτα για χρήση εκτός σύνδεσης, μεταξύ τους Bash, Python, Git και tmux. Από τα Πακέτα εγκαθιστάς συμβατά εργαλεία από το Termux Main. Για διαδραστικό παράθυρο πάνω από άλλες εφαρμογές επίλεξε Παράθυρο και δώσε άδεια επικάλυψης. Οι δύο εκδόσεις έχουν χωριστούς χώρους εργασίας. Ορισμένα πακέτα και τα επίσημα πρόσθετα χρειάζονται το Termux. Τα PDF αποθηκεύονται στις Λήψεις/DedSec Terminal. Το Linux μπορεί να αποθηκεύει και να αποδεσμεύει RAM σε αδράνεια. Ο φάκελος Termux Family παραμένει διαθέσιμος.
+Άνοιξε Ρυθμίσεις Launcher → Χρόνος οθόνης και παύση εφαρμογών για παύση 15, 30 ή 60 λεπτών ή μέχρι τα μεσάνυχτα. Τα ημερήσια όρια εγκατεστημένων εφαρμογών χρειάζονται πρόσβαση χρήσης. Ισχύουν μόνο για εκκινήσεις μέσω DedSec. Οι ανοιχτές εφαρμογές συνεχίζουν να λειτουργούν. Το Terminal 0.13 διατηρεί σταθερή τη διαδρομή του διερμηνέα στις ενημερώσεις και βρίσκει τις εντολές του pip. Δοκίμασε pkg install --dry-run για προεπισκόπηση, pkg check για έλεγχο και pkg reinstall για επανεγκατάσταση. Περιλαμβάνει 42 πακέτα για χρήση εκτός σύνδεσης, μεταξύ τους Bash, Python, Git και tmux. Από τα Πακέτα εγκαθιστάς συμβατά εργαλεία από το Termux Main. Για διαδραστικό παράθυρο πάνω από άλλες εφαρμογές επίλεξε Παράθυρο και δώσε άδεια επικάλυψης. Οι δύο εκδόσεις έχουν χωριστούς χώρους εργασίας. Ορισμένα πακέτα και τα επίσημα πρόσθετα χρειάζονται το Termux. Τα PDF αποθηκεύονται στις Λήψεις/DedSec Terminal. Το Linux μπορεί να αποθηκεύει και να αποδεσμεύει RAM σε αδράνεια. Ο φάκελος Termux Family παραμένει διαθέσιμος.
 
 #### Android
 
-[Αλλαγές στον Launcher 3.3.148](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.148-test-52513542938) · Υπογεγραμμένη δοκιμαστική έκδοση ARM. Τα [προαιρετικά APK του F-Droid](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) περιλαμβάνουν Fennec, Thunderbird, HeliBoard, Unstoppable Wallet και πέντε πακέτα Termux.
+[Αλλαγές στον Launcher 3.3.149](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.149-test-52614835104) · Υπογεγραμμένη δοκιμαστική έκδοση ARM. Τα [προαιρετικά APK του F-Droid](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) περιλαμβάνουν Fennec, Thunderbird, HeliBoard, Unstoppable Wallet και πέντε πακέτα Termux.
 
 Κράτησε πατημένο ένα widget για να το μετακινήσεις. Για αλλαγή μεγέθους σύρε μία από τις λαβές του.
 
@@ -342,15 +342,15 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Τι Βοηθά Να Λύσετε** — Προσάρμοσε την αρχική οθόνη, οργάνωσε τις εφαρμογές και κατέβασε μόνο όσες επιλέγεις.
 
-**Περιγραφή** — Για Android 8+ με ARM 64 bit. Οργάνωσε την αρχική οθόνη, όρισε παύσεις και άνοιξε το Terminal 0.12 με 42 πακέτα εκτός σύνδεσης και διαδραστικό αιωρούμενο παράθυρο. Οι εντολές χρησιμοποιούν τις άδειες που δίνεις στον Launcher.
+**Περιγραφή** — Για Android 8+ με ARM 64 bit. Οργάνωσε την αρχική οθόνη, όρισε παύσεις και άνοιξε το Terminal 0.13 με 42 πακέτα εκτός σύνδεσης και διαδραστικό αιωρούμενο παράθυρο. Οι εντολές χρησιμοποιούν τις άδειες που δίνεις στον Launcher.
 
 **Υποστήριξη Πλατφόρμας** — Android — APK
 
-**Έκδοση** — 3.3.148 — ARM64
+**Έκδοση** — 3.3.149 — ARM64
 
-**Λήψη** — [DedSec-Launcher-3.3.148-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARM64.apk) · [ZIP](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARM64.zip)
+**Λήψη** — [DedSec-Launcher-3.3.149-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARM64.apk) · [ZIP](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARM64.zip)
 
-**SHA-256** — `4ccb34648b635442578629e16686a137ae9abc4bf67ff116a08df2087bbd2b0c`
+**SHA-256** — `5a10688d2bfbe43e048abc53723672f8437bac25eceb22604dc50d0238db1f8c`
 
 </details>
 
@@ -359,11 +359,11 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 Προσάρμοσε την αρχική οθόνη, οργάνωσε τις εφαρμογές και κατέβασε μόνο όσες επιλέγεις.
 
-Για Android 8+ με ARM 32 bit (armeabi-v7a), ακόμη και σε κινητά με επεξεργαστή 64 bit και λειτουργικό 32 bit. Περιλαμβάνει τα ίδια εργαλεία του Terminal 0.12 με την έκδοση ARM64.
+Για Android 8+ με ARM 32 bit (armeabi-v7a), ακόμη και σε κινητά με επεξεργαστή 64 bit και λειτουργικό 32 bit. Περιλαμβάνει τα ίδια εργαλεία του Terminal 0.13 με την έκδοση ARM64.
 
-Android · 3.3.148 · [DedSec-Launcher-3.3.148-ARMv7.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Launcher-3.3.148-ARMv7.apk)
+Android · 3.3.149 · [DedSec-Launcher-3.3.149-ARMv7.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARMv7.apk)
 
-**SHA-256** — `42d82c6d7386a6d2d66a6875426077b977cfbcdb861459d6ec544cd129aad976`
+**SHA-256** — `b96190fbff085a88572b879b3724da9855bed87e703be6305150527c109c578b`
 
 </details>
 
@@ -372,11 +372,11 @@ Android · 3.3.148 · [DedSec-Launcher-3.3.148-ARMv7.apk](https://github.com/ded
 
 Εκτέλεσε τοπικές εντολές Android και συμβατά σενάρια χωρίς root.
 
-Χρησιμοποίησε Bash, Git, Python και tmux χωρίς ξεχωριστή εγκατάσταση Termux. Άλλαξε μεταξύ τεσσάρων συνεδριών VT ή γράψε σε αιωρούμενο παράθυρο. Με το pkg εγκαθιστάς συμβατά πακέτα από το Termux Main. Με το dedsec-api βλέπεις τις εντολές Android. Τα επίσημα πρόσθετα χρειάζονται το Termux.
+Χρησιμοποίησε Bash, Git, Python και tmux χωρίς σύνδεση. Δες τις αλλαγές πριν από την εγκατάσταση, έλεγξε τα αρχεία ή εγκατέστησε ξανά ένα πακέτο. Άνοιξε αντίγραφο αρχείου μόνο για ανάγνωση. Ορισμένα πακέτα και τα επίσημα πρόσθετα χρειάζονται το Termux.
 
-Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Terminal-0.12.apk)
+Android · 0.13 · [DedSec-Terminal-0.13.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Terminal-0.13.apk)
 
-**SHA-256** — `e4d7c404af69c5af5f2b654b579fc8549f386f6d965128d350d24a6bbd3da260`
+**SHA-256** — `d23b93cf9144343bb620450a610c074fc6a6c0c211fab254789e6ac42ef8b665`
 
 </details>
 
@@ -391,9 +391,9 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση** — 1.29
 
-**Λήψη** — [File-Explorer-1.29.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/File-Explorer-1.29.apk)
+**Λήψη** — [File-Explorer-1.29.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/File-Explorer-1.29.apk)
 
-**SHA-256** — `3825616462ed951657324789c54ae20c4d33ca1a563f4e312b97183db4c8319a`
+**SHA-256** — `851b04ae86063cb2570519667efe783add8020250e8e4e47c5cd2babde333ee0`
 
 </details>
 
@@ -408,9 +408,9 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση** — 0.5
 
-**Λήψη** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/Android-Savior-0.5.apk)
+**Λήψη** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/Android-Savior-0.5.apk)
 
-**SHA-256** — `156f90b1d7aa793c871bd5ddf9ad7ca66076dc6d25f15da2c10bc0850de1f3c7`
+**SHA-256** — `7590f88ec7149957850c88737b3734a1e810dabbd14204b9c9969af6daf06f15`
 
 </details>
 
@@ -425,9 +425,9 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση** — 1.3
 
-**Λήψη** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSec-Scripts-Reader-1.3.apk)
+**Λήψη** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Scripts-Reader-1.3.apk)
 
-**SHA-256** — `9da312761e2462829c3d65c3309d46a841f476392541d7b07ed4b5751382005c`
+**SHA-256** — `b3b085d79dddbdf7cb1bc58576c5242771e1fd8824d399750a78dc20e9383cc5`
 
 </details>
 
@@ -442,9 +442,9 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση** — 0.2
 
-**Λήψη** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/Anti-Virus-0.2.apk)
+**Λήψη** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/Anti-Virus-0.2.apk)
 
-**SHA-256** — `3a91fea543e115b00a9a42f02093770f6315c35cd6a341eee3205d46b117f37c`
+**SHA-256** — `0c04001d71068832080c384372497f0ec9b0dd3c50ee6cf67e626a01e06e1660`
 
 </details>
 
@@ -459,7 +459,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/ButSystem.apk)
+**Λήψη:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/ButSystem.apk)
 
 **SHA-256:** `f2d812f95ddfda646870bde85da53058839413afe43c23952e9fc127fbf7bb84`
 
@@ -476,7 +476,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/Connections.apk)
+**Λήψη:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/Connections.apk)
 
 **SHA-256:** `5bfd5fb3ba931ccf4a8c24ade187cf3d2062e13520079a47a552bd03bf1f247f`
 
@@ -493,7 +493,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DeadMansSwitch.apk)
+**Λήψη:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DeadMansSwitch.apk)
 
 **SHA-256:** `ac7f80d0d4bfb757b8e0e4daab1ddad416749977919ae8f80a184a414a5abf3f`
 
@@ -510,7 +510,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSecsServer.apk)
+**Λήψη:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSecsServer.apk)
 
 **SHA-256:** `2bb35a02c60f5569a3d2afc444394e283543e26441c9e4ecc42088e35577bb86`
 
@@ -527,7 +527,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DevicesFinder.apk)
+**Λήψη:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DevicesFinder.apk)
 
 **SHA-256:** `cc1cb9136729bda68271593ac2897059eb7d6ce8f8e1381661281c31b6f571ea`
 
@@ -544,7 +544,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DigitalFootprintFinder.apk)
+**Λήψη:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DigitalFootprintFinder.apk)
 
 **SHA-256:** `21f94d7ec37640ca4a445a7b2747b953f96858987beb5807374e838b9355baf8`
 
@@ -561,7 +561,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/SimpleWebsitesCreator.apk)
+**Λήψη:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/SimpleWebsitesCreator.apk)
 
 **SHA-256:** `bcd947fefca900032a3d85cd90c5faac819ba2378aac6404bc2e292bd0a804bd`
 
@@ -578,7 +578,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/DedSecsNetwork-debug.apk)
+**Λήψη:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSecsNetwork-debug.apk)
 
 **SHA-256:** `45e0c296cbf0877fe8b80180d42a50b29db57f7e342ef9507756391c2fb1676d`
 
@@ -595,7 +595,7 @@ Android · 0.12 · [DedSec-Terminal-0.12.apk](https://github.com/dedsec1121fk/De
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.148-test-52513542938/PhoneSpecs-debug.apk)
+**Λήψη:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/PhoneSpecs-debug.apk)
 
 **SHA-256:** `fd555ec3caa99f8cc7633b214867f82b528952e32218f9167e487c943fa38999`
 
