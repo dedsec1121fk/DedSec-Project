@@ -1,0 +1,48 @@
+name: Verify and mirror Launcher 3.3.153 for installed preview clients
+on:
+  workflow_dispatch:
+    inputs:
+      draft_id:
+        type: string
+        required: true
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && github.repository == 'dedsec1121fk/DedSec-Project'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Require an empty draft for the approved release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRAFT: ${{ inputs.draft_id }}
+        run: |
+          set -euo pipefail
+          [[ "$DRAFT" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/releases/$DRAFT" | jq -e '.draft and .prerelease and .tag_name=="launcher-v3.3.153-preview-53026564740" and (.assets|length)==0'
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/launcher-v3.3.153-preview-53026564740" --jq .object.sha)" = "$GITHUB_SHA"
+      - name: Verify the exact dual ARM APK tested from Android Files
+        run: |
+          set -euo pipefail
+          file=DedSec-Launcher-3.3.153-ARM.apk
+          curl --proto '=https' --proto-redir '=https' -fLsS --retry 3 --max-time 480 -o "$file" "https://github.com/dedsec1121fk/Android-Apps/releases/download/launcher-v3.3.153-arm-53026564740/$file"
+          test "$(stat -c %s "$file")" = 684311779
+          echo "f71868beb6b0cea43ddf2c2efeed97b67a8e2516e791a773549f53ba3d29cf22  $file" | sha256sum -c -
+          t="$ANDROID_HOME/build-tools/36.0.0"
+          "$t/apksigner" verify --print-certs "$file" | grep -F 'Signer #1 certificate SHA-256 digest: 8468565a2fbeabcf83725e3db0a71784c2fd0171dcf7705daef8a8a39177980d'
+          "$t/aapt" dump badging "$file" > manifest.txt
+          grep -F "name='com.dedsec.applauncher' versionCode='173' versionName='3.3.153'" manifest.txt
+          grep '^native-code:' manifest.txt | grep -F "'arm64-v8a'" | grep -F "'armeabi-v7a'"
+          if grep -E '^application-debuggable|^uses-split:' manifest.txt; then exit 1; fi
+      - name: Verify uploaded bytes before the preview can be published
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRAFT: ${{ inputs.draft_id }}
+        run: |
+          set -euo pipefail
+          file=DedSec-Launcher-3.3.153-ARM.apk
+          asset="$(gh api -X POST -H 'Content-Type: application/octet-stream' --input "$file" "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$DRAFT/assets?name=$file" --jq .id)"
+          [[ "$asset" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/releases/assets/$asset" -H 'Accept: application/octet-stream' > readback
+          cmp "$file" readback
