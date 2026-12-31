@@ -3,30 +3,30 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 169,
-  "versionName": "3.3.149",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARM64.apk",
-  "apkSha256": "5a10688d2bfbe43e048abc53723672f8437bac25eceb22604dc50d0238db1f8c",
-  "apkBytes": 603928463,
-  "publishedAt": "2026-12-29T22:20:22Z",
+  "versionCode": 173,
+  "versionName": "3.3.153",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/launcher-v3.3.153-preview-53026564740/DedSec-Launcher-3.3.153-ARM.apk",
+  "apkSha256": "f71868beb6b0cea43ddf2c2efeed97b67a8e2516e791a773549f53ba3d29cf22",
+  "apkBytes": 684311779,
+  "publishedAt": "2026-12-31T21:26:14Z",
   "changes_en": [
-    "Terminal 0.13 keeps interpreter paths stable during updates and finds pip commands. Preview installations with pkg install --dry-run, check installed files with pkg check and repair a package with pkg reinstall."
+    "Launcher 3.3.153 includes Terminal 0.15, interactive Bash, package queries and storage shortcuts. One 684 MB download supports both ARM64 and ARMv7. Keep Launcher installed when updating."
   ],
   "changes_el": [
-    "Το Terminal 0.13 διατηρεί σταθερή τη διαδρομή του διερμηνέα στις ενημερώσεις και βρίσκει τις εντολές του pip. Δοκίμασε pkg install --dry-run για προεπισκόπηση, pkg check για έλεγχο και pkg reinstall για επανεγκατάσταση."
+    "Ο Launcher 3.3.153 περιλαμβάνει Terminal 0.15, διαδραστικό Bash, ερωτήματα πακέτων και συντομεύσεις αποθήκευσης. Ένα αρχείο 684 MB υποστηρίζει ARM64 και ARMv7. Κράτησε τον Launcher εγκατεστημένο για την ενημέρωση."
   ],
   "variants": [
     {
       "abi": "arm64-v8a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARM64.apk",
-      "apkSha256": "5a10688d2bfbe43e048abc53723672f8437bac25eceb22604dc50d0238db1f8c",
-      "apkBytes": 603928463
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/launcher-v3.3.153-preview-53026564740/DedSec-Launcher-3.3.153-ARM.apk",
+      "apkBytes": 684311779,
+      "apkSha256": "f71868beb6b0cea43ddf2c2efeed97b67a8e2516e791a773549f53ba3d29cf22"
     },
     {
       "abi": "armeabi-v7a",
-      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.149-test-52614835104/DedSec-Launcher-3.3.149-ARMv7.apk",
-      "apkSha256": "b96190fbff085a88572b879b3724da9855bed87e703be6305150527c109c578b",
-      "apkBytes": 597494123
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/launcher-v3.3.153-preview-53026564740/DedSec-Launcher-3.3.153-ARM.apk",
+      "apkBytes": 684311779,
+      "apkSha256": "f71868beb6b0cea43ddf2c2efeed97b67a8e2516e791a773549f53ba3d29cf22"
     }
   ]
 }
